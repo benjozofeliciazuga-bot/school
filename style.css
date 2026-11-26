@@ -62,3 +62,58 @@
         display: flex;
     }
 }
+    body {
+        font-family: Arial, sans-serif;
+        line-height: 1.6rem;
+        }
+        .simple-section {
+            background-color: #142b15;
+            text-align: center;
+            padding: 50px 20px;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .simple-section h2 {
+            color: white;
+            font-size: 2.0rem;
+            margin-bottom: 20px;
+        }
+        .simple-section p {
+            font-size: 1.2rem;
+            color: #666;
+            margin-bottom: 30px;
+        .simple-sec {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            border: 1px solid #ccc;
+            margin: 20px;
+        }
+        .sec-2{
+            display: block;
+            text-align: center;
+            margin: 20px;
+            padding: 40px 20px;
+            color: #555;
+            background-color: #533737;
+            text-decoration: none;
+            border-radius: 50px;
+        } 
+        }
+        .btn {
+            display: inline-block;
+            padding: 14px 30px;
+            font-size: 16px;
+            font-weight:bold;
+            color:#333;
+            background-color: bisque;
+            text-decoration: none;
+            border-radius: 50px;
+        }
+        .btn:hover{
+            background-color: #555;
+            color:#ffff;
+
+        }
