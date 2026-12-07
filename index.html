@@ -9,74 +9,97 @@
     </head>
     <body>
         <header class="navbar">
-            <div class="logo">
-                <img src="handbag (1).png" alt="logo" width="60" height="60">
+            <div class="logo"> <a href="index.html"></a>
+                <img src="TZP!.png" alt="logo" width="60" height="60">
             </div>
             <button class="menu-top" id="menu-top">&#9776;</button>
             <!-- creating the navigation links -->
              <nav class="nav-links">
-                <a href="#">Home</a>
-                <a href="#">About</a>
-                <a href="#">Service</a>
-                <a href="#">Contact</a>
-                <a href="#">Product</a>
+                <a href="#simple-section">Home</a>
+                <a href="about.html">About</a>
+                <a href="services.html">Services</a>
+                <a href="contact.html">Contact</a>
+                <a href="product.html">Product</a>
              </nav>
         </header>
         <!-- Hero Section -->
-        <section class="simple-section">
-            <div class="container">
-                <h2>This is my first website</h2>
-                <p>My first website is a simple HTML page
-                    XYZ </p>
+        <section class="simple-section" id="simple-section">
+            <!-- <div class="container">
+                <h2>Welcome to Teacher Zuga Peter.</h2>
+                <p>Empowering Learners Through Effective
+                    English Education </p>
                 <a href="#" class="btn">Contact me</a>
+                
+                <img src= "teacher2.jpg" alt="teacher2" width="500" height="500">
+                </div> -->
+                <div class="container">
+                <h2>Welcome to a World of Learning, Growth and Excellence!</h2>
+                <p>TZP-Fluency with Finesse.
+                    Empowering Learners Through Effective
+                    English Education </p>
+                <a href="#" class="btn">Contact me</a>
+                </div>
+              
+          <div class="form-image">
+            <img src="teacher2.jpg" alt="TZP!" width="500" height="500">
+          </div>
         </section>
         <!-- About section -->
         <section class="simple-section">
             <div class="container">
-                <h2>This is my first website</h2>
-                <p>My first website is a simple HTML page
-                    XYZ </p>
+                <h2>Teacher Zuga is an English Language educator
+                    passionate about teaching, learning and
+                    effective communication.</h2>
+                <p>Fluency with Finesse </p>
                 <a href="#" class="btn">Contact me</a>
-                <div class="img-section">
-                    <img src= "handbag (1).png"alt="handbag.">
             </div>
         </section>
         <!-- Service Section -->
          <section class="services">
-            <h3> Services 1</h3>
+            <h3> Our Services </h3>
             <p>Know what we offer</p>
+
             <div class="card">
-            <h3> Services 2</h3>
-            <p>Lorem ipsum dolor sit amet consectetur
-                adipiscing elit. Quisquam, quod.</p>
+            <img src="Grammarpix.jpg" alt="Grammar" width="200" height="200">
+            <h3> English Grammar </h3>
+            <p>Simplified lessons on parts of speech, tenses,
+                prepositions, sentence construction and other
+                essential grammar topics. </p>
                 </div>
             <div class="card">
-            <h3> Services 3</h3>
-                <p>Lorem ipsum dolor sit amet consectetur
-                adipiscing elit. Quisquam, quod.</p>
+            <img src="SpokenEngpix.jpg" alt="Spoken English" width="200" height="200">
+            <h3> Spoken English and Communication </h3>
+                <p>Develop pronouciation, fluency, listening
+                    skills and cconfidence in everyday 
+                    communication. </p>
                 </div>
             <div class="card">
-                <h3> Services 4</h3>
-             <p>Lorem ipsum dolor sit amet consectetur
-                adipiscing elit. Quisquam, quod.</p>
+                <img src="Englishbooks.jpg" alt="Educational Resources" width="200" height="200">
+                <h3> Educational Resources</h3>
+             <p> Access learning materials, English grammar
+                notes and educational publications.</p>
                 </div>
          </section>
 
          <!-- Form section -->
-          <form>
-            <input type="text"
-            placeholder="Name">
-            <input type="email"
-            placeholder="Email">
-            <textarea
-             placeholder="Message"></textarea>
+          <section class="form-section">
+          <form action="https://api.web3forms.com/submit" method="POST">
+            <input type="hidden" name="access_key" value="809b2b78-be3f-4bb0-9579-0f597cf1f480">
+            <input type="text" placeholder="Name" name="name" required>
+            <input type="email" placeholder="Email" name="email" required>
+            <input type="message" placeholder="Message" name="message" required>
             <button type="submit">Submit</button>
-            <section class="form-section"
           </form>
           <div class="form-image">
-            <img src "handbag(1).png"alt="handbag">
+            <img src="teacher1.jpg" alt="TZP!" width="500" height="500">
           </div>
+          <!-- Google Maps -->
+           <!-- <map name="location">
+            <area shape="rect" coords="0,0,100,100" href="https://www.google.com/maps/place/Teacher+Zuga+Peter/@6.5243793,3.3792057,15z/data=!4m6!3m5!1s0x103bf4d2f8e9b1a5:0x7c8e9f8e9f8e9f8e!8m2!3d6.5243793!4d3.3792057!16s%2Fg%2F11c5v5v5v5?entry=ttu" alt="TZP!">
+        </map> -->
+          </section>
                 
+          <section>
                 <footer>
                     <span>&copy; 2024 My Website. All
                     rights reserved.</span>
@@ -84,6 +107,8 @@
                     <span>twitter</span>
                     <span>instagram</span>
                 </footer>
+        
+           </section>
         <script src="index.js" defer></script>
     </body>
 </html>
